@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.SmartAgent" parent="android:Theme.Material.NoActionBar" />
+</resources>

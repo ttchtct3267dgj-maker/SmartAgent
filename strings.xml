@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SmartAgent</string>
+    <string name="accessibility_desc">يسمح لتطبيق SmartAgent بقراءة محتوى الشاشة والضغط على العناصر نيابة عنك عند الطلب.</string>
+</resources>
